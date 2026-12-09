@@ -77,3 +77,11 @@ Learning advice
 Productivity advice
 
 Rest advice
+
+Your project should look like this:
+
+rule-based-ai-assistant/
+│
+├── smart_assistant.py
+└── README.md
+This is clean and simple for a beginner lab.
