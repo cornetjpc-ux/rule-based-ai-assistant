@@ -80,8 +80,13 @@ Rest advice
 
 Your project should look like this:
 
-rule-based-ai-assistant/
+python-data-processing-lab/
 │
-├── smart_assistant.py
-└── README.md
-This is clean and simple for a beginner lab.
+├── output/
+│   ├── cleaned_sales_data.csv
+│   └── insights.txt
+│
+├── sales_data.csv
+├── data_processing.py
+├── README.md
+└── requirements.txt
